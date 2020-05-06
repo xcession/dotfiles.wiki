@@ -14,7 +14,7 @@ $ dotfiles config --local status.showUntrackedFiles no
 3. Add `.dotfiles.git` directory to `.gitignore` to prevent recursion issues.
 4. Clone the repo.
 5. Checkout the repo.
-  - If you already have configuration files with identical names, checkout will fail. Backup and remove those fils. Skip backup if you don't need them.
+  > If you already have configuration files with identical names, checkout will fail. Backup and remove those fils. Skip backup if you don't need them.
 6. Prevent untracked files from showing up on `dotfiles status`.
 
 # Choosing dotfiles branch
