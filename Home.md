@@ -11,6 +11,9 @@
 This repository contains my personal dotfiles. They are stored here for convenience so that I may quickly access them on new machines or new installs.
 
 ## Branches
-- `master`: README
-- `linux`: Linux
+- `master`
+  - README and LICENSE
+- `linux`
+  - Linux configuration dotfiles (I'm using Arch Linux, but it should works with other Linux distributions too).
 - `macos`: macOS
+  - macOS configuration dotfiles (I'm currently using macOS Catalina (10.15.4)).
