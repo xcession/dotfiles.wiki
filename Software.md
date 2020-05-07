@@ -1,4 +1,4 @@
-## List of software
+# List of software
 
 - alacritty
 - [homebrew](https://brew.sh/) (macOS)
@@ -6,11 +6,12 @@
 - git
   - [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy)
 - [i3wm](https://github.com/i3/i3) (linux)
+  - [i3status](https://github.com/i3/i3status)
 - [kitty](https://github.com/kovidgoyal/kitty)
 - [lepton](https://github.com/hackjutsu/Lepton)
 - [neovim](https://github.com/neovim/neovim)
 - [nnn](https://github.com/jarun/nnn)
-- [sway ](https://github.com/swaywm/sway) (linux)
+- [sway](https://github.com/swaywm/sway) (linux)
 - [tmux](https://github.com/tmux/tmux)
   - [oh-my-tmux](https://github.com/gpakosz/.tmux)
 - [vifm](https://github.com/vifm/vifm)
