@@ -1,4 +1,4 @@
-# List of software
+# List of software and dependencies
 
 - [alacritty](https://github.com/alacritty/alacritty)
 - [homebrew](https://brew.sh/) (macOS)
@@ -10,6 +10,8 @@
 - [kitty](https://github.com/kovidgoyal/kitty)
 - [lepton](https://github.com/hackjutsu/Lepton)
 - [neovim](https://github.com/neovim/neovim)
+  - [eslint](https://github.com/eslint/eslint)
+  - [prettier](https://github.com/prettier/prettier)
 - [nnn](https://github.com/jarun/nnn)
 - [sway](https://github.com/swaywm/sway) (linux)
 - [tmux](https://github.com/tmux/tmux)
