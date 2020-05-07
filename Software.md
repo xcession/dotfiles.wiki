@@ -1,6 +1,6 @@
 # List of software
 
-- alacritty
+- [alacritty](https://github.com/alacritty/alacritty)
 - [homebrew](https://brew.sh/) (macOS)
 - [fzf](https://github.com/junegunn/fzf)
 - git
