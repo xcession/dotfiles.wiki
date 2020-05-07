@@ -1,6 +1,7 @@
 # List of software and dependencies
 
 - [alacritty](https://github.com/alacritty/alacritty)
+- [bat](https://github.com/sharkdp/bat)
 - [homebrew](https://brew.sh/) (macOS)
 - [fzf](https://github.com/junegunn/fzf)
 - git
