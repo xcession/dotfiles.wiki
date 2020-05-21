@@ -2,11 +2,11 @@
 
 - [alacritty](https://github.com/alacritty/alacritty)
 - [bat](https://github.com/sharkdp/bat)
-- [homebrew](https://brew.sh/) (macOS)
 - [fzf](https://github.com/junegunn/fzf)
 - git
   - [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy)
 - golang
+- [homebrew](https://brew.sh/) (macOS)
 - [i3wm](https://github.com/i3/i3) (Linux)
   - [i3status](https://github.com/i3/i3status)
 - imagemagick (Linux)
@@ -36,6 +36,7 @@
     - [vim-surround](https://github.com/tpope/vim-surround)
     - [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
 - [nnn](https://github.com/jarun/nnn)
+- [picom](https://github.com/yshui/picom) (Linux)
 - scrot (Linux)
 - [sway](https://github.com/swaywm/sway) (Linux)
 - [tmux](https://github.com/tmux/tmux)
