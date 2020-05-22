@@ -2,6 +2,7 @@
 
 - [alacritty](https://github.com/alacritty/alacritty)
 - [bat](https://github.com/sharkdp/bat)
+- [eslint](https://github.com/eslint/eslint)
 - [homebrew](https://brew.sh/) (macOS)
 - [fzf](https://github.com/junegunn/fzf)
 - git
@@ -36,12 +37,14 @@
     - [vim-surround](https://github.com/tpope/vim-surround)
     - [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
 - [nnn](https://github.com/jarun/nnn)
+- [prettier](https://github.com/prettier/prettier)
 - scrot (Linux)
 - [sway](https://github.com/swaywm/sway) (Linux)
 - [tmux](https://github.com/tmux/tmux)
   - [oh-my-tmux](https://github.com/gpakosz/.tmux)
   - [tmuxinator](https://github.com/tmuxinator/tmuxinator)
 - [vifm](https://github.com/vifm/vifm)
+- [vscodium](https://github.com/VSCodium/vscodium)
 - zsh
   - [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh)
   - [powerlevel10k](https://github.com/romkatv/powerlevel10k)
