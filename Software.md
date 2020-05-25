@@ -9,6 +9,7 @@
 - golang
 - [homebrew](https://brew.sh/) (macOS)
 - [i3wm](https://github.com/i3/i3) (Linux)
+  - [autotiling](https://github.com/nwg-piotr/autotiling)
   - [i3status](https://github.com/i3/i3status)
 - imagemagick (Linux)
 - [kitty](https://github.com/kovidgoyal/kitty)
