@@ -37,6 +37,7 @@
     - [quick-scope](https://github.com/unblevable/quick-scope)
     - [srcery-vim](https://github.com/srcery-colors/srcery-vim)
     - [ultisnips](https://github.com/SirVer/ultisnips)
+      - [vim-snippets](https://github.com/honza/vim-snippets)
     - [vim-airline](https://github.com/vim-airline/vim-airline)
     - [vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
     - [vim-characterize](https://github.com/tpope/vim-characterize)
