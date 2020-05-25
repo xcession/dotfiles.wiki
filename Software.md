@@ -27,8 +27,8 @@
       - [coc-tsserver](https://github.com/neoclide/coc-tsserver)
     - <del>[ctrlp](https://github.com/ctrlpvim/ctrlp.vim)</del>
     - [fzf.vim](https://github.com/junegunn/fzf.vim)
-      - [ripgrep](https://github.com/BurntSushi/ripgrep) or `the_silver_searcher`
-      - [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) or `ripgrep`
+      - [ripgrep](https://github.com/BurntSushi/ripgrep) (or `the_silver_searcher`)
+      - [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) (or `ripgrep`)
       - [vim-rooter](https://github.com/airblade/vim-rooter)
     - [goyo.vim](https://github.com/junegunn/goyo.vim)
     - [gv.vim](https://github.com/junegunn/gv.vim)
