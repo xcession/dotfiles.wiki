@@ -11,6 +11,7 @@
 - [i3wm](https://github.com/i3/i3) (Linux) (or [i3-gaps](https://github.com/Airblader/i3))
   - [autotiling](https://github.com/nwg-piotr/autotiling)
   - [i3status](https://github.com/i3/i3status)
+  - [polybar](https://github.com/polybar/polybar)
 - imagemagick (Linux)
 - [kitty](https://github.com/kovidgoyal/kitty)
 - [lepton](https://github.com/hackjutsu/Lepton)
