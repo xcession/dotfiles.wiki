@@ -56,6 +56,7 @@
 - [picom](https://github.com/yshui/picom) (Linux)
 - scrot (Linux)
 - [sway](https://github.com/swaywm/sway) (Linux)
+- [sxiv](https://github.com/muennich/sxiv) (Linux)
 - [tmux](https://github.com/tmux/tmux)
   - [oh-my-tmux](https://github.com/gpakosz/.tmux)
   - [tmuxinator](https://github.com/tmuxinator/tmuxinator)
