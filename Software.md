@@ -52,7 +52,7 @@
     - [vim-signify](https://github.com/mhinz/vim-signify)
     - [vim-surround](https://github.com/tpope/vim-surround)
     - [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
-- [nnn](https://github.com/jarun/nnn)
+- <del>[nnn](https://github.com/jarun/nnn)</del>
 - [prettier](https://github.com/prettier/prettier)
 - [picom](https://github.com/yshui/picom) (Linux)
 - scrot (Linux)
