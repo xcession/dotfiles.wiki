@@ -2,6 +2,7 @@
 
 - [alacritty](https://github.com/alacritty/alacritty)
 - [bat](https://github.com/sharkdp/bat)
+- [dmenu](https://tools.suckless.org/dmenu) (Linux)
 - [eslint](https://github.com/eslint/eslint)
 - [flameshot](https://github.com/lupoDharkael/flameshot) (Linux)
 - [fzf](https://github.com/junegunn/fzf)
