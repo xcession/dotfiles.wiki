@@ -62,8 +62,10 @@
 - [tmux](https://github.com/tmux/tmux)
   - [oh-my-tmux](https://github.com/gpakosz/.tmux)
   - [tmuxinator](https://github.com/tmuxinator/tmuxinator)
-- [vifm](https://github.com/vifm/vifm)
+- <del>[vifm](https://github.com/vifm/vifm)</del>
 - [vscodium](https://github.com/VSCodium/vscodium)
+- [zathura](https://pwmt.org/projects/zathura) (Linux)
+  - zathura-pdf-poppler (Linux)
 - zsh
   - [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh)
   - [powerlevel10k](https://github.com/romkatv/powerlevel10k)
