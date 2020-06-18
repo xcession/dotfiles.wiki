@@ -2,6 +2,7 @@
 
 - [alacritty](https://github.com/alacritty/alacritty)
 - [bat](https://github.com/sharkdp/bat)
+- [cmus](https://github.com/cmus/cmus)
 - [dmenu](https://tools.suckless.org/dmenu) (Linux)
 - [eslint](https://github.com/eslint/eslint)
 - [flameshot](https://github.com/lupoDharkael/flameshot) (Linux)
@@ -36,6 +37,7 @@
       - [vim-rooter](https://github.com/airblade/vim-rooter)
     - [goyo.vim](https://github.com/junegunn/goyo.vim)
     - [gv.vim](https://github.com/junegunn/gv.vim)
+    - [indentLine](https://github.com/Yggdroot/indentLine)
     - [limelight.vim](https://github.com/junegunn/limelight.vim)
     - <del>[nnn.vim](https://github.com/mcchrish/nnn.vim)</del>
     - [quick-scope](https://github.com/unblevable/quick-scope)
@@ -48,7 +50,7 @@
     - [vim-commentary](https://github.com/tpope/vim-commentary)
     - [vim-fugitive](https://github.com/tpope/vim-fugitive)
     - [vim-hexokinase](https://github.com/RRethy/vim-hexokinase) (depencies: `golang`)
-    - [vim-indent-guides](https://github.com/nathanaelkane/vim-indent-guides)
+    - <del>[vim-indent-guides](https://github.com/nathanaelkane/vim-indent-guides)</del>
     - [vim-polyglot](https://github.com/sheerun/vim-polyglot)
     - [vim-signify](https://github.com/mhinz/vim-signify)
     - [vim-surround](https://github.com/tpope/vim-surround)
