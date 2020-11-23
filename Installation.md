@@ -10,7 +10,7 @@ $ dotfiles config --local status.showUntrackedFiles no
 ```
 
 1. Create alias to ensure that the git bare repository works without problem.
-2. Reload the shell setting to use that alias.
+2. Reload the shell settings to use that alias.
 3. Add `.dotfiles.git` directory to `.gitignore` to prevent recursion issues.
 4. Clone the repo.
 5. Checkout the repo.
