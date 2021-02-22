@@ -59,6 +59,7 @@
 - [prettier](https://github.com/prettier/prettier)
 - [picom](https://github.com/yshui/picom) (Linux)
 - scrot (Linux)
+- [splatmoji](https://github.com/cspeterson/splatmoji) (Linux)
 - [sway](https://github.com/swaywm/sway) (Linux)
 - [sxiv](https://github.com/muennich/sxiv) (Linux)
 - [tmux](https://github.com/tmux/tmux)
