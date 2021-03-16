@@ -36,6 +36,8 @@
       - [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) (or `ripgrep`)
       - [vim-rooter](https://github.com/airblade/vim-rooter)
     - [goyo.vim](https://github.com/junegunn/goyo.vim)
+    - <del>[gruvbox](https://github.com/morhetz/gruvbox)</del> (Replaced with the community version)
+    - [gruvbox](https://github.com/gruvbox-community/gruvbox)
     - [gv.vim](https://github.com/junegunn/gv.vim)
     - [indentLine](https://github.com/Yggdroot/indentLine)
     - [limelight.vim](https://github.com/junegunn/limelight.vim)
