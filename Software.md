@@ -4,6 +4,7 @@
 - [bat](https://github.com/sharkdp/bat)
 - [cmus](https://github.com/cmus/cmus)
 - [dmenu](https://tools.suckless.org/dmenu) (Linux)
+- [dunst](https://github.com/dunst-project/dunst) (Linux)
 - [eslint](https://github.com/eslint/eslint)
 - [flameshot](https://github.com/lupoDharkael/flameshot) (Linux)
 - [fzf](https://github.com/junegunn/fzf)
@@ -31,7 +32,7 @@
       - [coc-prettier](https://github.com/neoclide/coc-prettier)
       - [coc-tsserver](https://github.com/neoclide/coc-tsserver)
     - <del>[ctrlp](https://github.com/ctrlpvim/ctrlp.vim)</del>
-    - [fzf.vim](https://github.com/junegunn/fzf.vim)
+    - <del>[fzf.vim](https://github.com/junegunn/fzf.vim)</del>
       - [ripgrep](https://github.com/BurntSushi/ripgrep) (or `the_silver_searcher`)
       - [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) (or `ripgrep`)
       - [vim-rooter](https://github.com/airblade/vim-rooter)
@@ -44,6 +45,7 @@
     - <del>[nnn.vim](https://github.com/mcchrish/nnn.vim)</del>
     - [quick-scope](https://github.com/unblevable/quick-scope)
     - [srcery-vim](https://github.com/srcery-colors/srcery-vim)
+    - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) (Requires Neovim 0.5+)
     - [ultisnips](https://github.com/SirVer/ultisnips)
       - [vim-snippets](https://github.com/honza/vim-snippets)
     - [vim-airline](https://github.com/vim-airline/vim-airline)
@@ -58,6 +60,7 @@
     - [vim-surround](https://github.com/tpope/vim-surround)
     - [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
 - <del>[nnn](https://github.com/jarun/nnn)</del>
+- [nitrogen](https://github.com/l3ib/nitrogen) (Linux)
 - [prettier](https://github.com/prettier/prettier)
 - [picom](https://github.com/yshui/picom) (Linux)
 - scrot (Linux)
