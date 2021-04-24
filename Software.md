@@ -58,8 +58,8 @@
     - [indentLine](https://github.com/Yggdroot/indentLine)
     - [limelight.vim](https://github.com/junegunn/limelight.vim)
     - <del>[nnn.vim](https://github.com/mcchrish/nnn.vim)</del>
-    - [nvim-tree](https://github.com/kyazdani42/nvim-tree)
-    - [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons)
+    - [nvim-tree](https://github.com/kyazdani42/nvim-tree) (Requires Neovim 0.5+)
+    - [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons) (Requires Neovim 0.5+)
     - [onedark.vim](https://github.com/joshdick/onedark.vim)
     - [quick-scope](https://github.com/unblevable/quick-scope)
     - <del>[srcery-vim](https://github.com/srcery-colors/srcery-vim)</del>
