@@ -17,8 +17,8 @@
 - [splatmoji](https://github.com/cspeterson/splatmoji)
 - [sway](https://github.com/swaywm/sway)
 - [sxiv](https://github.com/muennich/sxiv)
-- [zathura](https://pwmt.org/projects/zathura) (Linux)
-  - zathura-pdf-poppler (Linux)
+- [zathura](https://pwmt.org/projects/zathura)
+  - zathura-pdf-poppler
 
 ## macOS only
 
@@ -72,7 +72,7 @@
     - [vim-commentary](https://github.com/tpope/vim-commentary)
     - [vim-easymotion](https://github.com/easymotion/vim-easymotion)
     - [vim-fugitive](https://github.com/tpope/vim-fugitive)
-    - [vim-hexokinase](https://github.com/RRethy/vim-hexokinase) (Depencies: `go`)
+    - [vim-hexokinase](https://github.com/RRethy/vim-hexokinase) (Dependencies: `go`)
     - <del>[vim-indent-guides](https://github.com/nathanaelkane/vim-indent-guides)</del>
     - [vim-polyglot](https://github.com/sheerun/vim-polyglot)
     - [vim-rooter](https://github.com/airblade/vim-rooter)
@@ -89,7 +89,7 @@
 - <del>[vifm](https://github.com/vifm/vifm)</del>
 - [vscodium](https://github.com/VSCodium/vscodium)
 - zsh
-  - [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh)
+  - [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) (Dependencies: `nodejs`, `yarn`)
   - [powerlevel10k](https://github.com/romkatv/powerlevel10k)
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
   - [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
