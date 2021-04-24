@@ -10,7 +10,7 @@
 - [fzf](https://github.com/junegunn/fzf)
 - git
   - [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy)
-- golang
+- [go](https://github.com/golang/go)
 - [homebrew](https://brew.sh/) (macOS)
 - [i3wm](https://github.com/i3/i3) (Linux) (or [i3-gaps](https://github.com/Airblader/i3))
   - [autotiling](https://github.com/nwg-piotr/autotiling) (Linux)
@@ -53,7 +53,7 @@
     - [vim-characterize](https://github.com/tpope/vim-characterize)
     - [vim-commentary](https://github.com/tpope/vim-commentary)
     - [vim-fugitive](https://github.com/tpope/vim-fugitive)
-    - [vim-hexokinase](https://github.com/RRethy/vim-hexokinase) (depencies: `golang`)
+    - [vim-hexokinase](https://github.com/RRethy/vim-hexokinase) (depencies: `go`)
     - <del>[vim-indent-guides](https://github.com/nathanaelkane/vim-indent-guides)</del>
     - [vim-polyglot](https://github.com/sheerun/vim-polyglot)
     - [vim-signify](https://github.com/mhinz/vim-signify)
