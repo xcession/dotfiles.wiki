@@ -60,9 +60,9 @@
     - <del>[nnn.vim](https://github.com/mcchrish/nnn.vim)</del>
     - [nvim-tree](https://github.com/kyazdani42/nvim-tree) (Requires Neovim 0.5+)
     - [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons) (Requires Neovim 0.5+)
-    - [onedark.vim](https://github.com/joshdick/onedark.vim)
+    - <del>[onedark.vim](https://github.com/joshdick/onedark.vim)</del>
     - [quick-scope](https://github.com/unblevable/quick-scope)
-    - <del>[srcery-vim](https://github.com/srcery-colors/srcery-vim)</del>
+    - [srcery-vim](https://github.com/srcery-colors/srcery-vim)
     - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) (Requires Neovim 0.5+)
     - [ultisnips](https://github.com/SirVer/ultisnips)
     - [vader.vim](https://github.com/junegunn/vader.vim)
@@ -90,6 +90,7 @@
 - [vscodium](https://github.com/VSCodium/vscodium)
 - zsh
   - [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) (Dependencies: `nodejs`, `yarn`)
-  - [powerlevel10k](https://github.com/romkatv/powerlevel10k)
+  - <del>[powerlevel10k](https://github.com/romkatv/powerlevel10k)</del>
+  - [starship](https://github.com/starship/starship)
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
   - [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
