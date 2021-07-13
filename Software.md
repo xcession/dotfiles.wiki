@@ -56,23 +56,25 @@
     - [gruvbox](https://github.com/gruvbox-community/gruvbox)
     - [gv.vim](https://github.com/junegunn/gv.vim)
     - [indentLine](https://github.com/Yggdroot/indentLine)
+    - [lightline.vim](https://github.com/itchyny/lightline.vim)
     - [limelight.vim](https://github.com/junegunn/limelight.vim)
     - <del>[nnn.vim](https://github.com/mcchrish/nnn.vim)</del>
     - [nvim-tree](https://github.com/kyazdani42/nvim-tree) (Requires Neovim 0.5+)
     - [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons) (Requires Neovim 0.5+)
     - <del>[onedark.vim](https://github.com/joshdick/onedark.vim)</del>
     - [quick-scope](https://github.com/unblevable/quick-scope)
-    - [srcery-vim](https://github.com/srcery-colors/srcery-vim)
+    - <del>[srcery-vim](https://github.com/srcery-colors/srcery-vim)</del>
     - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) (Requires Neovim 0.5+)
     - [ultisnips](https://github.com/SirVer/ultisnips)
     - [vader.vim](https://github.com/junegunn/vader.vim)
-    - [vim-airline](https://github.com/vim-airline/vim-airline)
-    - [vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
+    - <del>[vim-airline](https://github.com/vim-airline/vim-airline)</del>
+    - <del>[vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)</del>
     - [vim-characterize](https://github.com/tpope/vim-characterize)
     - [vim-commentary](https://github.com/tpope/vim-commentary)
     - [vim-easymotion](https://github.com/easymotion/vim-easymotion)
     - [vim-fugitive](https://github.com/tpope/vim-fugitive)
     - [vim-hexokinase](https://github.com/RRethy/vim-hexokinase) (Dependencies: `go`)
+    - [vim-horizon](https://github.com/ntk148v/vim-horizon)
     - <del>[vim-indent-guides](https://github.com/nathanaelkane/vim-indent-guides)</del>
     - [vim-polyglot](https://github.com/sheerun/vim-polyglot)
     - [vim-rooter](https://github.com/airblade/vim-rooter)
